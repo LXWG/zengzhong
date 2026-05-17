@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1e293b" />
+    <title>增肌营养知识库</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+    <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+    <header class="app-header">
+      <div class="title-wrap">
+        <p class="eyebrow">Muscle Nutrition Notes</p>
+        <h1>增肌营养知识库</h1>
+        <p class="subtext">
+          来自《增肌营养+食谱》30 节汇总，支持手机端快速检索与离线阅读
+        </p>
+      </div>
+      <div class="header-actions">
+        <label class="search-box">
+          <span>搜索</span>
+          <input id="searchInput" type="search" placeholder="输入关键词，例如：蛋白质、肌酸、碳水循环" />
+        </label>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="lesson-nav">
+        <div class="nav-head">
+          <h2>课时目录</h2>
+          <p id="resultCount">加载中...</p>
+        </div>
+        <ul id="lessonList" class="lesson-list"></ul>
+      </aside>
+
+      <section class="content-panel">
+        <article id="lessonDetail" class="lesson-detail">
+          <div class="placeholder">
+            <h2>正在准备内容...</h2>
+            <p>如果你看到这段文字较久，请检查文件路径或刷新页面。</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>仅供个人学习参考，不替代医疗建议。</p>
+    </footer>
+
+    <script defer src="./app.js"></script>
+  </body>
+</html>

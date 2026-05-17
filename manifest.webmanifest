@@ -1,0 +1,21 @@
+{
+  "name": "增肌营养知识库",
+  "short_name": "增肌知识库",
+  "description": "基于增肌营养课程笔记的手机查询知识库",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f7fb",
+  "theme_color": "#1e293b",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./assets/snack-combos.png",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/recipe-by-weight.png",
+      "type": "image/png"
+    }
+  ]
+}
